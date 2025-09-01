@@ -8,4 +8,4 @@ public class SurfclubApplication {
     public static void main(String[] args) {
         SpringApplication.run(SurfclubApplication.class, args);
     }
-}
+}  
